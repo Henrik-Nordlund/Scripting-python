@@ -10,6 +10,9 @@ The solutions are saved as individual Python files. Most are designed to solve a
 
 Short comments have been added where appropriate to explain the logic.
 
+
+View the CodingBat exercises: 	<a href = "https://github.com/Henrik-Nordlund/Incident-handling">Incident Handling & Investigation</a>
+
 ## Practical Python Exercises
 
 This section contains practical examples of using Python for tasks beyond individual programming puzzles.
