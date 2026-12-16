@@ -24,12 +24,14 @@ The script performs the following steps:
 6. **Prepare the updated data** – Use `join()` to convert the updated list back into a newline-separated string.
 7. **Write the changes** – Open the file in write mode and use `write()` to save the updated allow list.
 
-<img width="1228" height="411" alt="Read the file contents" src="https://github.com/user-attachments/assets/6a939617-049b-4cfd-b9db-9e8dda638603" />   
+<img width="1228" height="411" alt="Read the file contents" src="https://github.com/user-attachments/assets/6a939617-049b-4cfd-b9db-9e8dda638603" />       
+Reading the allow list from a text file
 
-<img width="1136" height="501" alt="Convert the string into a list" src="https://github.com/user-attachments/assets/8844de2c-ec5f-42f5-97d5-4899f4822585" />    
+<img width="1136" height="501" alt="Convert the string into a list" src="https://github.com/user-attachments/assets/8844de2c-ec5f-42f5-97d5-4899f4822585" />         
+Converting file contents into a list
 
-<img width="773" height="221" alt="Remove IP addresses that are on the remove list" src="https://github.com/user-attachments/assets/99445bcd-d3c0-43da-8922-e42d68655acd" />
-
+<img width="773" height="221" alt="Remove IP addresses that are on the remove list" src="https://github.com/user-attachments/assets/99445bcd-d3c0-43da-8922-e42d68655acd" />     
+Removing unauthorized IP addresses
 
 ## Python Concepts and Functions
 
