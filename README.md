@@ -26,6 +26,6 @@ Additional exercises covering Python scripting, data processing, and automation 
 
 I use **Visual Studio Code** for writing and reviewing Python code. However, the files can also be opened in any text editor, such as Notepad, if you simply want to inspect the solutions. Just click on them right here on GitHub.
 
----
+
 All the best.  
 /Henrik
