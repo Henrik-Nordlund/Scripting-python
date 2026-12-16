@@ -4,7 +4,7 @@
 
 This project demonstrates basic Python file manipulation and data processing through a security-related use case. The task is to update an IP allow list by removing addresses that are no longer authorized to access a restricted network.
 
-The exercise was completed by me as part of the **Google Cybersecurity Professional Certificate** and demonstrates how Python can be used to read, process, filter, and update data stored in a text file.
+The exercise was completed as part of the **Google Cybersecurity Professional Certificate** and demonstrates how Python can be used to read, process, filter, and update data stored in a text file.
 
 ## Scenario
 
@@ -84,5 +84,3 @@ with open(import_file, "w") as file:
 ## Learning Outcome
 
 This exercise demonstrates a practical application of Python for handling structured text data and automating a simple access-management task. It combines file operations, data conversion, iteration, conditional logic, and list manipulation into one coherent workflow.
-
-The project represents foundational Python scripting skills rather than a production-ready access-control solution.
