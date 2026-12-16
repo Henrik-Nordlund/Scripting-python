@@ -4,9 +4,9 @@ This repository contains Python exercises and practical examples covering progra
 
 ## CodingBat Exercises
 
-The repository includes my solutions to all available CodingBat Python exercises.
+The repository includes my solutions to all CodingBat Python exercises.
 
-The solutions are saved as individual Python files. Most are designed to solve a specific task by defining a function, as required by CodingBat. Since these functions are not called from a standalone program, opening the files directly will not necessarily produce any output.
+The solutions are saved as individual Python files. Most are designed to solve a specific task by defining a function, as required by CodingBat. Since these functions are not called from a standalone program such as the CodingBat platform, opening the files directly will not necessarily produce any output.
 
 Short comments have been added where appropriate to explain the logic.
 
@@ -24,8 +24,7 @@ Additional exercises covering Python scripting, data processing, and automation 
 
 ## Tools
 
-I use **Visual Studio Code** for writing and reviewing Python code. However, the files can also be opened in any text editor, such as Notepad, if you simply want to inspect the solutions. Just click on them right here on GitHub.
-
+I use Visual Studio Code for writing and reviewing Python code. However, the files can also be opened in any text editor, such as Notepad, if you simply want to inspect the code. They can also be viewed directly on GitHub.
 
 All the best.  
 /Henrik
