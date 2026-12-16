@@ -6,7 +6,7 @@ This repository contains Python exercises and practical examples covering progra
 
 The repository includes my solutions to all CodingBat Python exercises.
 
-The solutions are saved as individual Python files. Most are designed to solve a specific task by defining a function, as required by CodingBat. Since these functions are not called from a standalone program such as the CodingBat platform, opening the files directly will not necessarily produce any output.
+The solutions are saved as individual Python files. Most are designed to solve a specific task by defining a function, as required by CodingBat. Since these functions are not called from a standalone program such as the CodingBat platform, opening the files directly will not necessarily produce any output. However, if you run them from an IDE such as Visual Studio Code with appropriate function calls or test code, they will produce the expected output of course.
 
 Short comments have been added where appropriate to explain the logic.
 
