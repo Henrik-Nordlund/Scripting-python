@@ -27,13 +27,14 @@ The script performs the following steps:
 <img width="1228" height="411" alt="Read the file contents" src="https://github.com/user-attachments/assets/6a939617-049b-4cfd-b9db-9e8dda638603" />       
 Reading the allow list from a text file
 
-    
+<br>    
 
     
 
 <img width="1136" height="501" alt="Convert the string into a list" src="https://github.com/user-attachments/assets/8844de2c-ec5f-42f5-97d5-4899f4822585" />         
 Converting file contents into a list
 
+<br>
 
         
 <img width="773" height="221" alt="Remove IP addresses that are on the remove list" src="https://github.com/user-attachments/assets/99445bcd-d3c0-43da-8922-e42d68655acd" />     
