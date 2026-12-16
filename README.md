@@ -1,10 +1,31 @@
-I have solved all the puzzles on the website codingbat with python as the chosen programming language.
-The solutions are saved as python files, but opening them will not execute any code.
-The reason being that typically codingbat require for a specific puzzle to create a function that solves a specific task.
-Since that function is not called upon within a proper program, nothing will happen.
+# Python – Scripting, Problem Solving & File Handling
 
-In addition I have added a description on how to open an external file, manipulate it and finally close the now updated file using python. 
+This repository contains Python exercises and practical examples covering programming fundamentals, problem solving, file handling, and data manipulation.
 
-I prefer VS Code myself, but you might as well use a simple texteditor such as notepad or something (instead of an IDE) if you want to check it out.
-Where I think I it is appropriate I have added short comments.
+## CodingBat Exercises
+
+The repository includes my solutions to all available CodingBat Python exercises.
+
+The solutions are saved as individual Python files. Most are designed to solve a specific task by defining a function, as required by CodingBat. Since these functions are not called from a standalone program, opening the files directly will not necessarily produce any output.
+
+Short comments have been added where appropriate to explain the logic.
+
+## Practical Python Exercises
+
+This section contains practical examples of using Python for tasks beyond individual programming puzzles.
+
+The first exercise demonstrates how to:
+- Open and read an external text file.
+- Convert and manipulate its contents.
+- Process data using loops and conditional statements.
+- Update and write the modified contents back to the file.
+
+Additional exercises covering Python scripting, data processing, and automation will be added to this section.
+
+## Tools
+
+I use **Visual Studio Code** for writing and reviewing Python code. However, the files can also be opened in any text editor, such as Notepad, if you simply want to inspect the solutions. Just click on them right here on GitHub.
+
+---
+All the best.
 /Henrik
