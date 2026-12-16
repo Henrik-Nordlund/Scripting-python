@@ -11,7 +11,7 @@ The solutions are saved as individual Python files. Most are designed to solve a
 Short comments have been added where appropriate to explain the logic.
 
 
-View the CodingBat exercises: 	<a href = "https://github.com/Henrik-Nordlund/Incident-handling">Incident Handling & Investigation</a>
+View the CodingBat exercises: 	<a href = "https://github.com/Henrik-Nordlund/Scripting-python/tree/main/Codingbat%20exercises%20and%20my%20solutions">Codingbat exercises and my solutions</a>
 
 ## Practical Python Exercises
 
