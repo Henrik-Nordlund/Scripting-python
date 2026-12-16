@@ -22,7 +22,7 @@ The first exercise demonstrates how to:
 - Process data using loops and conditional statements.
 - Update and write the modified contents back to the file.
 
-[View the first practical exercise: Update a file through a Python script](https://github.com/Henrik-Nordlund/Scripting-python/tree/main/Update%20a%20file%20through%20a%20python%20algoritm)
+View the first practical exercise: [Update a file through a Python script](https://github.com/Henrik-Nordlund/Scripting-python/tree/main/Update%20a%20file%20through%20a%20python%20algoritm)
 
 Additional exercises covering Python scripting, data processing, and automation will be added to this section.
 
