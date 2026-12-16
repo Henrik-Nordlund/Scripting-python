@@ -10,8 +10,7 @@ The solutions are saved as individual Python files. Most are designed to solve a
 
 Short comments have been added where appropriate to explain the logic.
 
-
-View the CodingBat exercises: 	<a href = "https://github.com/Henrik-Nordlund/Scripting-python/tree/main/Codingbat%20exercises%20and%20my%20solutions">Codingbat exercises and my solutions</a>
+[View the CodingBat exercises and my solutions](https://github.com/Henrik-Nordlund/Scripting-python/tree/main/Codingbat%20exercises%20and%20my%20solutions)
 
 ## Practical Python Exercises
 
@@ -23,8 +22,7 @@ The first exercise demonstrates how to:
 - Process data using loops and conditional statements.
 - Update and write the modified contents back to the file.
 
-View the first practical exercise: 	<a href = "https://github.com/Henrik-Nordlund/Scripting-python/tree/main/Update%20a%20file%20through%20a%20python%20algoritm">Update a file through a Python algorithm</a>
-
+[View the first practical exercise: Update a file through a Python script](https://github.com/Henrik-Nordlund/Scripting-python/tree/main/Update%20a%20file%20through%20a%20python%20algoritm)
 
 Additional exercises covering Python scripting, data processing, and automation will be added to this section.
 
@@ -32,5 +30,5 @@ Additional exercises covering Python scripting, data processing, and automation 
 
 I use Visual Studio Code for writing and reviewing Python code. However, the files can also be opened in any text editor, such as Notepad, if you simply want to inspect the code. They can also be viewed directly on GitHub.
 
-All the best.  
+All the best,  
 /Henrik
