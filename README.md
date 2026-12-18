@@ -18,7 +18,7 @@ This section contains practical examples of using Python for tasks beyond indivi
 
 ### File Handling – IP Allow List Management       
 
-The first exercise demonstrates how to:
+This exercise demonstrates how to:
 - Open and read an external text file.
 - Convert and manipulate its contents.
 - Process data using loops and conditional statements.
