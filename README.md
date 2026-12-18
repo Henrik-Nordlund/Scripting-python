@@ -24,7 +24,18 @@ The first exercise demonstrates how to:
 
 View the first practical exercise: [IP Allow List Management](https://github.com/Henrik-Nordlund/Scripting-python/tree/main/Update%20a%20file%20through%20a%20python%20algoritm)
 
+Automating Desktop Excel Workbooks with xlwings
+
+A practical automation project using Python and xlwings to connect two desktop Excel workbooks, transfer input data and control Excel calculations directly.
+
+The project demonstrates how Python can automate workflows involving multiple Excel workbooks and leverage Excel's own calculation capabilities.
+
+View the Excel automation project: [Automating Desktop Excel workbooks with xlwings](https://github.com/Henrik-Nordlund/automating-desktop-excel-workbooks-xlwings)
+
 Additional exercises covering Python scripting, data processing, and automation will be added to this section.
+
+
+
 
 ## Tools
 
