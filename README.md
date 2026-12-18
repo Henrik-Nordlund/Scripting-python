@@ -28,9 +28,9 @@ View the first practical exercise: [IP Allow List Management](https://github.com
 
 ### Automating Desktop Excel Workbooks with xlwings    
 
-A practical automation project using Python and xlwings to connect two desktop Excel workbooks, transfer input data and control Excel calculations directly.
+A practical automation project using Python and xlwings to connect two desktop Excel workbooks, transfer input data and control Excel calculations directly. The main difference between xlwings and openpyxl, another popular library in python automation, is that you directly control desktop Excel workbooks.
 
-The project demonstrates how Python can automate workflows involving multiple Excel workbooks and leverage Excel's own calculation capabilities.
+The project demonstrates how Python can automate workflows involving one or multiple Excel workbooks and leverage Excel's own calculation capabilities. It is applicable in any office environment that utilizes Excel.
 
 View the Excel automation project: [Automating Desktop Excel workbooks with xlwings](https://github.com/Henrik-Nordlund/automating-desktop-excel-workbooks-xlwings)
 
