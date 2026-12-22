@@ -38,14 +38,13 @@ View the Excel automation project: [Automating Desktop Excel workbooks with xlwi
 
 ### Automated Excel Reporting with openpyxl
 
-A practical Python project demonstrating how to retrieve, process and present IT asset data in an automated Excel report. Often appreciated by company management, marketing, HR and other groups who tend to be more familiar with Excel.
+A practical Python project demonstrating how to retrieve, process and present IT asset data in an automated Excel report. Excel-based reports can make processed information more accessible to management, HR, marketing and other departments that commonly use Excel in their daily work.
 
 The project uses SQL for data retrieval and openpyxl to generate a structured Excel workbook containing an asset inventory, summary information, conditional formatting and charts.
 
-It demonstrates how Python can be used to automate data processing and reporting tasks without requiring the desktop version of the Excel application.
+It demonstrates how Python can automate data processing and reporting tasks without requiring the Excel desktop application.
 
 View the project: [IT Asset Inventory Reporting with openpyxl](https://github.com/Henrik-Nordlund/IT-Asset-Inventory-Reporting)
-
 
 
 Additional exercises covering Python scripting, data processing, and automation will be added to this section.
