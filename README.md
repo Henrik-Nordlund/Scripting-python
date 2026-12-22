@@ -42,7 +42,7 @@ A practical Python project demonstrating how to retrieve, process and present IT
 
 The project uses SQL for data retrieval and openpyxl to generate a structured Excel workbook containing an asset inventory, summary information, conditional formatting and charts.
 
-It demonstrates how Python can be used to automate data processing and reporting tasks without requiring the Excel desktop application.
+It demonstrates how Python can be used to automate data processing and reporting tasks without requiring the desktop version of the Excel application.
 
 View the project: [IT Asset Inventory Reporting with openpyxl](https://github.com/Henrik-Nordlund/IT-Asset-Inventory-Reporting)
 
